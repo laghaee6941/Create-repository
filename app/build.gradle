@@ -1,0 +1,37 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+}
+
+android {
+
+    namespace 'com.simple.callcontrol'
+
+    compileSdk 34
+
+    defaultConfig {
+
+        applicationId "com.simple.callcontrol"
+
+        minSdk 26
+
+        targetSdk 34
+
+        versionCode 1
+
+        versionName "1.0"
+    }
+
+    buildTypes {
+
+        release {
+
+            minifyEnabled false
+        }
+    }
+}
+
+dependencies {
+
+    implementation "org.jetbrains.kotlin:kotlin-stdlib:1.9.0"
+}
